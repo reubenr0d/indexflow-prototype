@@ -7,9 +7,9 @@
   "network": "sepolia",
   "vaultAddress": "0xac767ae383c1807ee626bca007ef25932c796178",
   "vaultName": "Minestarters Quality Matrix",
-  "runId": "2026-12-18T12:44:54.448Z",
-  "startedAt": "2026-12-18T12:44:26.465Z",
-  "finishedAt": "2026-12-18T12:44:54.448Z",
+  "runId": "2026-12-18T18:09:52.347Z",
+  "startedAt": "2026-12-18T18:09:13.421Z",
+  "finishedAt": "2026-12-18T18:09:52.347Z",
   "status": "failed",
   "usage": {
     "turns": 1,
