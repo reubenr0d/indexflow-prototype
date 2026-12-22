@@ -7,9 +7,9 @@
   "network": "sepolia",
   "vaultAddress": "0xcc2c466da6cdd4b03dd92988ad7f1dbfa7d1c33f",
   "vaultName": "IndexFlow mETH Carry",
-  "runId": "2026-12-22T03:59:55.220Z",
-  "startedAt": "2026-12-22T03:59:32.553Z",
-  "finishedAt": "2026-12-22T03:59:55.220Z",
+  "runId": "2026-12-22T11:39:11.705Z",
+  "startedAt": "2026-12-22T11:38:46.458Z",
+  "finishedAt": "2026-12-22T11:39:11.705Z",
   "status": "failed",
   "usage": {
     "turns": 1,
