@@ -7,9 +7,9 @@
   "network": "sepolia",
   "vaultAddress": "0x4dcd435461e27f8bfb580d216b8d69490023a0ba",
   "vaultName": "Minestarters ML Picks",
-  "runId": "2026-12-27T07:12:57.947Z",
-  "startedAt": "2026-12-27T07:11:59.258Z",
-  "finishedAt": "2026-12-27T07:12:57.947Z",
+  "runId": "2026-12-27T14:34:14.254Z",
+  "startedAt": "2026-12-27T14:33:07.722Z",
+  "finishedAt": "2026-12-27T14:34:14.254Z",
   "status": "failed",
   "usage": {
     "turns": 1,
