@@ -7,9 +7,9 @@
   "network": "sepolia",
   "vaultAddress": null,
   "vaultName": null,
-  "runId": "2026-12-21T18:17:23.214Z",
-  "startedAt": "2026-12-21T18:17:22.416Z",
-  "finishedAt": "2026-12-21T18:17:23.214Z",
+  "runId": "2026-12-28T19:29:59.301Z",
+  "startedAt": "2026-12-28T19:29:58.631Z",
+  "finishedAt": "2026-12-28T19:29:59.301Z",
   "status": "failed",
   "usage": {
     "turns": 1,
